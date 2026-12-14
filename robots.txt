@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://esportsindian054.github.io/Mahakal-ESports/sitemap.xml
